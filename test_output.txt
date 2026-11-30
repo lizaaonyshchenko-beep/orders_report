@@ -1,0 +1,13 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\lizaa\OneDrive\Desktop\orders_report\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\user\OneDrive\Desktop\orders_report
+plugins: anyio-4.16.0
+collecting ... collected 4 items
+
+tests/test_calculator.py::test_total_revenue PASSED                      [ 25%]
+tests/test_calculator.py::test_quantity_by_item_adds_same_items PASSED   [ 50%]
+tests/test_calculator.py::test_most_popular_item PASSED                  [ 75%]
+tests/test_calculator.py::test_no_orders PASSED                          [100%]
+
+============================== 4 passed in 0.02s ==============================
